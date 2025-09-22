@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartTrack Campus - Login</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="logo">
+        <span> SmartTrack CAMPUS</span>
+    </div>
+
+    <div class="login-container">
+        <div class="login-box student-box">
+            <h2>Student Login</h2>
+            <form id="studentForm">
+                <div class="form-group">
+                    <input type="email" id="studentEmail" placeholder="Email Address" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" id="studentPassword" placeholder="Password" required>
+                </div>
+                <button type="submit" class="btn student-btn">Login</button>
+                <a href="#" class="forgot">Forgot Password?</a>
+            </form>
+        </div>
+
+        <div class="login-box admin-box">
+            <h2>Admin Login</h2>
+            <form id="adminForm">
+                <div class="form-group">
+                    <input type="email" id="adminEmail" placeholder="Email Address" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" id="adminPassword" placeholder="Password" required>
+                </div>
+                <button type="submit" class="btn admin-btn">Login</button>
+                <a href="#" class="forgot">Forgot Password?</a>
+            </form>
+        </div>
+    </div>
+    
+    <script src="index.js"></script>
+</body>
+</html>

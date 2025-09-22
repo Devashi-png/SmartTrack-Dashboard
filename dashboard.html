@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartTrack Campus</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="sidebar">
+            <div class="logo-container">
+                <i class="fas fa-user-circle profile-icon-sidebar"></i>
+                <span class="logo-text">SmartTrack <br> <span class="campus-text">CAMPUS</span></span>
+            </div>
+            <ul class="menu">
+                <li data-page="dashboard" class="active"><a><i class="fas fa-th-large"></i> Dashboard</a></li>
+                <li data-page="attendance"><a><i class="fas fa-star"></i> Attendance</a></li>
+                <li data-page="schedule"><a><i class="fas fa-calendar-alt"></i> Schedule</a></li>
+                <li data-page="task"><a><i class="fas fa-tasks"></i> Task</a></li>
+                <li data-page="settings"><a><i class="fas fa-cog"></i> Settings</a></li>
+            </ul>
+        </div>
+
+        <div class="content-area">
+            <div class="header-bar">
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="user-profile">
+                    <i class="fas fa-user"></i>
+                </div>
+            </div>
+
+            <div class="content active" id="dashboard">
+                <h1>Dashboard</h1>
+                <div class="cards">
+                    <div class="card blue">
+                        <h3>Current Class:</h3>
+                        <p><strong>Modern History</strong><br>10:00 AM</p>
+                    </div>
+                    <div class="card green">
+                        <h3>Attendance:</h3>
+                        <p><strong>92%</strong><br>This Month</p>
+                    </div>
+                    <div class="card orange">
+                        <h3>Recommended Task:</h3>
+                        <p>Review C++ Syntax</p>
+                    </div>
+                </div>
+                <div class="upcoming">
+                    <h3>Upcoming Classes</h3>
+                    <ul>
+                        <li><i class="fas fa-chevron-right"></i> Physics Lecture</li>
+                        <li><i class="fas fa-chevron-right"></i> Data Structures Lab</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="content" id="attendance">
+                <h1>Attendance</h1>
+                <div class="tabs-container">
+                    <div class="tabs">
+                        <button data-view="month" class="active">Month</button>
+                        <button data-view="week">Week</button>
+                        <button data-view="day">Day</button>
+                    </div>
+                    <div class="date-picker-container">
+                        <input type="text" id="date-picker" placeholder="Select Date" class="date-input">
+                    </div>
+                </div>
+
+                <div class="attendance-data" id="attendance-month">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Subject</th>
+                                <th>1</th><th>2</th><th>3</th><th>6</th><th>7</th><th>10</th><th>30</th><th>31</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Calculus I</td>
+                                <td><span class="absent">Absent</span></td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="absent">Absent</span></td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="absent">Absent</span></td>
+                                <td><span class="absent">Absent</span></td>
+                            </tr>
+                            <tr>
+                                <td>Data Structures</td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="present">Present</span></td>
+                            </tr>
+                            <tr>
+                                <td>Web Dev</td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="absent">Absent</span></td>
+                                <td><span class="absent">Absent</span></td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="absent">Absent</span></td>
+                                <td><span class="present">Present</span></td>
+                            </tr>
+                            <tr>
+                                <td>Ethics</td>
+                                <td><span class="absent">Absent</span></td>
+                                <td><span class="absent">Absent</span></td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="absent">Absent</span></td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="present">Present</span></td>
+                            </tr>
+                            <tr>
+                                <td>Physics</td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="absent">Absent</span></td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="present">Present</span></td>
+                                <td><span class="absent">Absent</span></td>
+                                <td><span class="present">Present</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="stats">
+                        <h3>Statistics</h3>
+                        <p>Monthly Percentage: 88%</p>
+                        <p>Total Classes: 60</p>
+                        <p>Absences: 12</p>
+                    </div>
+                </div>
+
+                <div class="attendance-data hidden" id="attendance-week">
+                    <h3>Weekly Attendance</h3>
+                    <p>Week's Attendance data will be displayed here.</p>
+                </div>
+
+                <div class="attendance-data hidden" id="attendance-day">
+                    <h3>Daily Attendance</h3>
+                    <p>Day's Attendance data will be displayed here.</p>
+                </div>
+            </div>
+
+            <div class="content" id="schedule">
+                <h1>Class Schedule</h1>
+                <table class="schedule-table">
+                    <thead>
+                        <tr>
+                            <th>Day</th>
+                            <th>9:00 - 10:00</th>
+                            <th>10:00 - 11:00</th>
+                            <th>11:00 - 12:00</th>
+                            <th>1:00 - 2:00</th>
+                            <th>2:00 - 3:00</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Monday</td>
+                            <td>Calculus I</td>
+                            <td>Modern History</td>
+                            <td>Data Structures</td>
+                            <td>Break</td>
+                            <td>Web Dev</td>
+                        </tr>
+                        <tr>
+                            <td>Tuesday</td>
+                            <td>Physics</td>
+                            <td>Ethics</td>
+                            <td>Calculus I</td>
+                            <td>Break</td>
+                            <td>Data Structures</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="content" id="task">
+                <h1>Tasks</h1>
+                <div class="task-grid-container">
+                    <div class="task-section assignments-section">
+                        <h3>Assignments</h3>
+                        <div class="task-card assignment">
+                            <i class="fas fa-book-open icon-blue"></i>
+                            <div class="card-content">
+                                <h4>Database Management</h4>
+                                <p>Due Fri, Oct 20</p>
+                                <span class="pill pending">Pending</span>
+                            </div>
+                        </div>
+                        <div class="task-card assignment">
+                            <i class="fas fa-check-circle icon-green"></i>
+                            <div class="card-content">
+                                <h4>Ethics in IT</h4>
+                                <p>Due Oct 10</p>
+                                <span class="pill completed">Completed</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="task-section suggested-section">
+                        <h3>Suggested Tasks</h3>
+                        <div class="task-card suggested">
+                            <i class="fas fa-dna icon-orange"></i>
+                            <div class="card-content">
+                                <h4>Read Article: "Future of AI in Healthcare"</h4>
+                                <p>Biology</p>
+                            </div>
+                        </div>
+                        <div class="task-card suggested">
+                            <i class="fas fa-code icon-orange"></i>
+                            <div class="card-content">
+                                <h4>Practice: SQL Queries on Khan Academy</h4>
+                                <p>Coding</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="task-section todo-section">
+                        <h3>My To-Do List</h3>
+                        <div class="add-task-container">
+                            <input type="text" id="newTaskInput" placeholder="Add a new task...">
+                            <button id="addTaskBtn"><i class="fas fa-plus"></i></button>
+                        </div>
+                        <ul id="todoList" class="todo-list">
+                            </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content" id="settings">
+                <h1>Settings</h1>
+                <p>Profile, Security, and App Preferences</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>
